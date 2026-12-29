@@ -1,3 +1,10 @@
+## 29/12/2026 — Backup do banco no Railway limitado a 2 cópias
+
+Authorization: explicit-user-authorization
+Scope: regra de trabalho em AGENTS.md e CLAUDE.md, pedida por Bruno para todos os repositórios; sem alteração do aplicativo, do banco, das cópias existentes ou da agenda automática.
+
+Cópias feitas à mão antes de publicações não tinham validade e se acumulavam até o limite do Railway, que passou a recusar cópia nova no projeto do chatbot. A regra guarda no máximo 2 cópias por banco, além do banco em uso, e recicla a mais antiga somente depois de confirmar a nova. Apagar é definitivo e pede confirmação de Bruno. Os dois guias permanecem idênticos.
+
 ## 30/10/2026 — Configuração do deploy sai do `railway.json`
 
 Authorization: explicit-user-authorization
